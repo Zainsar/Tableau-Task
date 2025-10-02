@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0912.2314                               -->
+<workbook original-version='18.1' source-build='2025.2.3 (20252.25.0912.2314)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Top_10_U_S__universities_by_research_doctorates__2024' inline='true' name='federated.0negqw81olt0d415fbjqz1iuc51p' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Top_10_U_S__universities_by_research_doctorates__2024' name='textscan.0ug97680vql74c11wla8d1482utj'>
+            <connection class='textscan' directory='E:/Downloads' filename='Top_10_U_S__universities_by_research_doctorates__2024.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0ug97680vql74c11wla8d1482utj' name='Top_10_U_S__universities_by_research_doctorates__2024.csv' table='[Top_10_U_S__universities_by_research_doctorates__2024#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_PK' separator=','>
+            <column datatype='string' name='University' ordinal='0' />
+            <column datatype='integer' name='PhD_Count' ordinal='1' />
+            <column datatype='integer' name='Year' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Top_10_U_S__universities_by_research_doctorates__2024.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;Rs&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_PK&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>University</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[University]</local-name>
+            <parent-name>[Top_10_U_S__universities_by_research_doctorates__2024.csv]</parent-name>
+            <remote-alias>University</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Top_10_U_S__universities_by_research_doctorates__2024.csv_EF9D15EECD424BD8A1C2F03F2D24E876]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PhD_Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[PhD_Count]</local-name>
+            <parent-name>[Top_10_U_S__universities_by_research_doctorates__2024.csv]</parent-name>
+            <remote-alias>PhD_Count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Top_10_U_S__universities_by_research_doctorates__2024.csv_EF9D15EECD424BD8A1C2F03F2D24E876]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[Top_10_U_S__universities_by_research_doctorates__2024.csv]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Top_10_U_S__universities_by_research_doctorates__2024.csv_EF9D15EECD424BD8A1C2F03F2D24E876]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='PhD Count' datatype='integer' name='[PhD_Count]' role='measure' type='quantitative' />
+      <column datatype='integer' name='[Year]' role='dimension' type='quantitative' />
+      <column caption='Top_10_U_S__universities_by_research_doctorates__2024.csv' datatype='table' name='[__tableau_internal_object_id__].[Top_10_U_S__universities_by_research_doctorates__2024.csv_EF9D15EECD424BD8A1C2F03F2D24E876]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Pakistan&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Top_10_U_S__universities_by_research_doctorates__2024.csv' id='Top_10_U_S__universities_by_research_doctorates__2024.csv_EF9D15EECD424BD8A1C2F03F2D24E876'>
+            <properties context=''>
+              <relation connection='textscan.0ug97680vql74c11wla8d1482utj' name='Top_10_U_S__universities_by_research_doctorates__2024.csv' table='[Top_10_U_S__universities_by_research_doctorates__2024#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_PK' separator=','>
+                  <column datatype='string' name='University' ordinal='0' />
+                  <column datatype='integer' name='PhD_Count' ordinal='1' />
+                  <column datatype='integer' name='Year' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Top_10_U_S__universities_by_research_doctorates__2024' name='federated.0negqw81olt0d415fbjqz1iuc51p' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0negqw81olt0d415fbjqz1iuc51p'>
+            <column caption='PhD Count' datatype='integer' name='[PhD_Count]' role='measure' type='quantitative' />
+            <column datatype='string' name='[University]' role='dimension' type='nominal' />
+            <column-instance column='[University]' derivation='None' name='[none:University:nk]' pivot='key' type='nominal' />
+            <column-instance column='[PhD_Count]' derivation='Sum' name='[pcto:sum:PhD_Count:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]' />
+              <wedge-size column='[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]' />
+              <text column='[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{88AE7CA1-7B2B-4FA7-8C5B-C71FD5E2EF23}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <selection-collection>
+          <tuple-selection>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Purdue U., West Lafayette&quot;</value>
+                <value>0.1013320054774057</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Texas A&amp;M U., College Station and Health Science Center&quot;</value>
+                <value>0.092368977965890706</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. California, Berkeley&quot;</value>
+                <value>0.10033611353168181</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. California, Los Angeles&quot;</value>
+                <value>0.094609734843769444</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. Florida&quot;</value>
+                <value>0.092866923938752649</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. Illinois, Urbana-Champaign&quot;</value>
+                <value>0.10108303249097472</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. Michigan, Ann Arbor&quot;</value>
+                <value>0.11651935764969501</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. Texas, The, Austin&quot;</value>
+                <value>0.097846383667372083</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;U. Wisconsin-Madison&quot;</value>
+                <value>0.10344827586206896</value>
+              </tuple>
+            </tuple-reference>
+            <tuple-reference>
+              <tuple-descriptor>
+                <pane-descriptor>
+                  <x-fields />
+                  <y-fields />
+                </pane-descriptor>
+                <columns>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+                  <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[pcto:sum:PhD_Count:qk]</field>
+                </columns>
+              </tuple-descriptor>
+              <tuple>
+                <value>&quot;Walden U.&quot;</value>
+                <value>0.099589194572388892</value>
+              </tuple>
+            </tuple-reference>
+          </tuple-selection>
+        </selection-collection>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0negqw81olt0d415fbjqz1iuc51p].[none:University:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{78C368E9-6153-40D3-A1C8-B1C80613236B}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Sheet 1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAd+0lEQVR4nO3deXQc1YHv8W/1KrV6leTWYi2W9w3vmMXgcQhJCBmC4wkhZjJMAmHJNry8
+      DDl5hExm8rIQOCTnvUyYvOEkZCYJSyBsIWwGQjA4NhhLljewZFvWrlZv6n2ruu8P2caLbGvp
+      ltqu+znHf7i6+1ZJql/XrVt3UYQQAknSKcNUH4AkTSUZAEnXZAAkXZMBkHRNBkDSNRkASddk
+      ACRdkwGQdE0GQNI1GQBJ12QAJF2TAZB0TQZA0jUZAEnXZAAkXZMBkHRNBkDSNRkASddkACRd
+      kwGQdE0GQNI1GQBJ12QAJF2TAZB0TQZA0jUZAEnXZAAkXZMBkHRNBkDSNRkASddkACRdkwGQ
+      dE0GQNI1GQBJ12QAJF2TAZB0TQZA0jUZAEnXZAAkXZMBkHRNBkDSNRkASddkACRdkwGQdE0G
+      QNI1GQBJ12QAJF0zTfUBSIUTiUTYu3cvixYtIhQKMTAwgNPpRFEUMpkMRqOReDyO1+ulpqYG
+      s9k86ccYi8U4ePAgbrcbv9/P8uXL2bdvH7W1tQwMDACQyWRQVZWSkhIcDge1tbUoipKX/csA
+      nMdSqRTJZJKenh6EEPT09ACgaRqaphEKhXA4HOzatYtMJsPs2bNPKSORSOD3+zl48OCxf+Fw
+      iEw6QzqdJpVKEoomEQYLTkcZdlspNlsp3goPM2c2MX/+fBoaGqioqMBisZxSfmlpKQaDgVAo
+      hKIoaJpGRUUFqVQKs9mM3+/HYrEQDAYxGo0cPnwYu92Oy+XKy+9IBuA85nK5cDqduN1uAOrq
+      6qioqGBwcJDa2lo8Hg9ut5twOAyAEIJIJMKuXbt444032N3aSjqVxG4rpbK8nPq66Sya2YjV
+      OgezyYTZbMZoNLKjV2VLl0ZGzeFXVTQ1S7s/yaa2NuKPbkZNhLGQYvb0ci5dvYK1a9cyf/58
+      bDYb8XicQCBAZWUliUSCoaEhgsEgmqaRy+WwWCyoqkpTUxNGo5H+/n6EEHn7HSkin6VJ5xwh
+      BMFgkBdffJFNL79EJBymrraaCxYsYHrt6KpFRwNwNmo2TWSwm2DXPszZEBfMqmHDtX/LlVde
+      id1uz8ePM2YyADqVTqd5/fXXeeSRRwj5faxesZylixdhtVrHXNZoA3CybDpBf9u7ZAfbueKi
+      hVz/meu46KKLMBqNYy5rvGQAdEQIQTKZ5NFHH+W5Z59h7swZXLRqJfaysgmVO94AHC8dH6Jn
+      31+pNoW49QufY/369ZNyUy4DoBORSIQHHniA117ZxNpLLmL1yhV5a0nJRwCOUnMZune/hTV2
+      iK/deiPXX399QYMgA3CeU1WVxx9/nF//6pd87Ip1LJo/L28n/lH5DMBRQmj4DuxE9O/gx9/7
+      NuvWrctr+UfJAJzHWltb+dEPf0CddxofXre2YHXrQgTgKDWbpmPHy6yeaee7d99FY2NjXsuX
+      ATgPpVIp7r33Xva2tvDpT16Dy+Us6P4KGQA4cu8yNEhfywt8/eZPc9NNN+XtKiYDcJ7p6Ojg
+      W9+8kyUL5rFq+bK8V3dGUugAHCWERteuN1hRI/jp/ffhdE482LIv0HlCCMFTTz3FrX9/Haur
+      zCxbMGdSTv7JpCgGGpb8DUtLuvjCpz7Ejh07JlymDMB5QNM07rnnHh77+Y/5u4vn4yq1EGhr
+      QdPUqT60PBNcZt3F55s6+dmVCR6881qeeOLxCT0ZlgE4x2WzWe7852/Q/ubzfGTFfExHbnQz
+      0RCRrv157TYw1WqNfm60v4iigKPEyI+udtLy0Nf5xX88gKaNrwomA3AOi8fjfPVLt5PpaOXS
+      RbNOeT3Sc4BUeHAKjiz/zGT5kuMZbIbMsW1Gg8I3P+wi+dqP+P73/m1cIZABOEclEglu/vw/
+      Up7sY9ns+pHfJATB9p2o2fTkHlzeCTbaX6XJ3H/KK4qicMsaN3UHfsW3v3XnmEuWATgHZbNZ
+      7vjaV2myJJg93XvG96qZFMH2ned0VehCy3tcWfLuGd9z3QoXM7p/zw++/7/HVLYMwDlG0zTu
+      vusurKGOs578RyWDA8T6Owp7YAVSZQzwBccLGJSzB3jjKieW5l/w4IMPAsNfFFu3bqWvr49o
+      NMqOHTvo6Ohg27ZtHDp0iFdeeUWOB5gKkUiE3bt3HxsFddlll9HR0cHAwABut5tIJEI0GqWy
+      spJsNovb7Wb27NkoisJ9992Hf+9WLlk4c0z7DHfsw+qswFJW2Idi+WQmy62O53AaEqN6v6Io
+      3LrGzQ+f/C7PVlXx0Y9+lGw2y+HDh1m5ciWZTAa3283u3btZunQpwWBQBmAqOJ1OnE4nmUwG
+      u92OpmmUlJSQTCY5ePAgZWVlVFZWkkqlyGQy+Hw+7HY7LS0tvP3843x89aIxt/ELTSWwfwdV
+      Sy7DYDwX/uyCDWVvMNfUNaZPGRSFb13p4Y77vsLcuZtwuVxUVFRw4MAB4vE4g4ODlJeXEwqF
+      mDNnjnwSPBWi0Sj79+/H6/WSSCTwer309/djtVppbGwkEAjQ3d1NU1MTQggGBwcxmUzc9g/X
+      8+mLF2A2jb9Pj726Ec/MC/L6kKwQT4KXWtr5uvP3mJTxlRtOqHxjczkP/eFlys7Q3VsG4ByQ
+      zWa54frruNBrosI58ZFTlfMvxFZRnYcjG5bvAHgMEb7n/hUeY2xC5Ww9lGCT+Rruue+nGAwj
+      3+7Km+AiJ4TgJ/ffT40SzcvJDxA80EouncxLWflmQOUWx3MTPvkBLm6y4Wp/nGefeeYM+5OK
+      Wnt7O68+9QhLZtblrUwtmybQ1oIY59PTwhF80raFC8wH81bil9d6ePT/3k0oFBrxdRmAIqZp
+      Gt+563/x8VXz896xLT3kJ9JzoIieDwjmmTtZb9tMPn9Uk0Hhy8tT/PT+e0f8WWUAitgfn30W
+      U7gbZ1lpQcof6tpPJhYuSNljZVeSfMXx1Lhves9keX0pQ9v+m717957ymgxAkYrH4/z8J/ey
+      dsncwu1EaATamtFy2cLtYxQMaHzR8Rzleaj3n84dlzu451/uPKW/kAxAkfrNb37D4mo7RmNh
+      /0S5ZJzQwd1TWBUSfKT0HVZa9hd0L9McJi5gJ5s3bz5huwxAEUokEjz96G9Y0FAzKfuLD3YT
+      93VPyr5ONsvUw3Vlr+e13n86G1c4eeiB+08IuwxAEXryySdpdJowGCZvRFf40B6yycJVQUZi
+      VxLc5vgjJcrkVMHcNiP1se00Nzcf2yYDUGTS6TS//+2vWT67YVL3q6lZgm07EZM0isyAxufs
+      L1NrCkzK/o66cbWDB3/+0+OOQyoq27dvx6XFJ9TdYbzS0SBDXYWtix+1rqSZNdbdk7Kv41U7
+      zZgO/5nu7uEqnwxAkXnkd789/QCXSRDpLvwosnrjABvLXp2Uev9I/naBhSeffBKQASgq0WiU
+      95vfxm23TeFRCAJtLajZzNnfOg4lSprbnc9QaihM+acjBGhZE6m+SubHF7P9+ecRQsju0MXk
+      tddeY27V1PfXHx5F1kLl/Avz/ARasLHsFRpNvjyWeZY9agrZkJOM3012yAHCgAJU9u6hvb1d
+      BqCYPP/006ydO5cUUz+GNxkcIDZwGEf1jLyVuca6iw+VtOStvNMRAtR4KWlfOdmQC5EzAicG
+      +erpdTz22GMyAMUimUyi9vSz8bIbiWTidMf9dMZ8+JJhVDE1ndbCh/ZidXiwlE18OaJqY4Ab
+      7S+PamjjeAgBWtpMJuAh43ejpaycfNIfb6bDwa+3bZMBKBZ79uxhUYUXg6LgttpxW+0s8jSS
+      UjP0JYJ0RAfoTQRIq5PXbUFoKoG2FqouWDOhUWTDU5o8TZkhlcejG6ZljWSHHGR85eRiNhCj
+      u601GQxk22QVqGhs3ryZy+fMO2GboiiUmqzMdNYw01kzvAZXaojDsQG6YoNEs4Xv05+NRwgf
+      fg9P09iHYQ4TfKbsz8w09eXtmISmkIuWDdfrQy6EOr4m45UOpwxAsdi3o5lbL/3wGd9jMZqo
+      LaugtqyC1V6NcDpGZ8xHZ8xHKB0rWFUp1tdBiatyXKPIVlj287HSdybc5CkEqMkSsgEXmYAb
+      LW3hTFWc0bjY65UBKAZCCFL9A5SNYX0uo2KgosRJRYmTZRWziOdSdMUG6YoP0p8Iks3rE11B
+      6GArljInppLRN9FWGMJ80fGncdf7hQCRNZEJucj43agxGxM96Y83w+GQASgGoVCIaZaScX9e
+      URTs5lIWeBpY4Gkgo2bpTQTojA3SE/eTyE28VUnNpAkeaGXagtUopxlfezwzOW5z/HHUU5oc
+      T2jKcL3e7yYbdoBWuKfiMgBFoLOzk3qnO2/lWYxmZjiqmeGoRhMavmSY7rifw9EBwpn4uMtN
+      hQeJ9h7EWXfqgtonEnzS9iYLLYdHXbYQoCZKyAyWkwm6ENnJWbVeBqAItLW1MXPa6GZ5GyuD
+      YqDaVk61rZyVlXMYysTpifs5HPMxkAihMbbqSbjzfayuCqwOz2nfc4H5INfYtoyqPC1jIuP3
+      kAm4UROFGfl2JjIARWD//v1cV1Nb8P0oxzWxLvQ0klKz9B4JQ0/cT0bLnb0QoRFoa6F6yeUY
+      TKeePm5DlFscz51xaKNQDWTDDtKD5eQidhBTt5CHDEARCAWDeJvyN0/PaAw3sVqY5aplprOG
+      nFAZTI6uiTWXjBE8uIvKuctP2G5E5Yv2P1FujJ7yGaFBLlZGxu8hG3KO+HR2KsgAFIFsOn1s
+      YYupoCgKZuXEJtahdJzOmI/DsQGC6RjaSU2sicFu4p5plE37YLqWj5duZaml/dj/hQAtZSET
+      cJMJeNBSE2+6zDcZgCKQS6UxKsXTMdeoGCgvcVBe4mBpxUziuTRdMR+dsUF8ydCxqlLwwK4j
+      9wIlOJU419j+iqIceTobdpLxe8hFR/90dirIABSBXCo9qcMfx2K4ibXkWBNrWs3SnwhyOOaj
+      Nx4g0NaCoXwVn7e/gCViIuavJxd2INRz49Q6N47yfKeqGIroCnAmVqOZRkcVDXYvyZzG/nAY
+      m9aMKVNFX7cLezxZZJWcM5MBKBBN09A0DZPJRDqdPjY5q9FoJJvNYjrSgqIoCkaL+Ugde+ru
+      A0ZDCEFGg4G4Rk9cI5AUWO0qrnnv8XB4KZ5Vq5gWDFPf20dDTx9V/iDGopt+8UQyAAXS3NxM
+      IpFgzZo1dHZ2cuDAASwWCzabjWg0Snl5OZqm4XA4UMxmNK1Ypig80dGTvj+u0RvT8KcEHxyq
+      YObiHUQsKtHkbkpLmvBN8+KbVsG7SxdTmkwxvX+Axu5e6voGKEsU39VBBqBAvF4vLS0tCCEw
+      Go0sXryYffv2YTAYcDgcZLNZcrkc3d3dDIZCqEX2TZlRBX1HT/qkYKSjK6/qxT1tAHJgVASB
+      odfweq7BZByejz9ZWkJ7UyPtTY0gBNMCoSNXh36qBwcxFkHoZQAKxGKxsGzZMiKRCBUVFTid
+      TiKRCF6vl66uLubOnYumaQwODvLGG2+QUUfxEKrA0qoY/qaPawwmxBmfESsGlaZFzcNr9prA
+      rEBKixMYeoVp7o9jMFhO+oDCYGU5g5Xl7LhgIdZ0hukDPmZ09TC934czNv4uGhMhA1AgVVVV
+      p2xbuHAhAJWVlce2ORwO6uvr6QuHKS/Lz/z/Y5HKCfoTw9/0gROqN2dW29SGzTH8wMukgMMo
+      SGkKmZyfUHQL5c61KKe7sVcU0iVWDjbWc7CxHkXTKA8PUd/bT2N3L1X+AObc5MxPJANQBGbP
+      ns37L73Ooun5WwPgTI4/6YMpgTrGmojZkqJ+zokzLXvMMHhksFoifQBT3IHLvnJU5QmDgUC5
+      h0C5h5ZF8ylJpakZ9H9wdYjGCnbvIANQBGbPns0LDz9esPKFEKRVGDjum36sJ/1xpdEwfzdm
+      64ldrD3mEwuMJHZiMrkoKzlbz9GTKAqp0hIONdRxqKEOg6riHorScKxlKYAlm7/qogxAEWho
+      aKBzaOQVTMZLCEFKHW6y7I2P75t+JDbnENUNB07Z7jGdXLggFHkTk8GO1TL+fk6a0Uiw3E2w
+      3D18dUinqfb5mXGkZckRi2GYwM8lA1AE7HY7EUVBCDGheXiEECRz0J/Q6I+PrU4/yj0wY8FO
+      DMZT24QqzKfuSKDiH3qNqvJrMBkdE9+9opAqKaGjoY6OhjoUTcMzFKGhp4+63n5qfH4sudFf
+      HVRNkwEoFo6GOqKpJM7Ssc0Kd/Sk741r9MU1Qqkzt95MhKeqj/Kq3hFfc48QAABNJPEPvYrX
+      ffWpLUMTJAwGgh43QY+blsULKEmlqfIHaOzqob63H2csjuEM6x68PzQkA1Aslq2+kJb9h1k7
+      d8FZ3zuZJ/1RBkOOpgUtpx3c7jGBgkCMcLuazQUIRv5ChevDp28ZyoNUiZXDdbUcrqsFIfAM
+      Rajv6aO+t5/pAz5MOfWEo9s66JMBKBaXXnopTz6/6YwBSGQFvUceToXSk/sQqarxIGWuodO+
+      XmYUmBXInOawkplOhuLv4ipblfcF/0akKITcLkJuF62L5mPOZKnxDdLY3UtDbz+uoQj70ikZ
+      gGIxa9Ys9sciJ2wTQpDIceyJ7GSf9EeZLSka5p55KnO7EcwGyJyh+T6aaMVksGO3nf0ql29Z
+      i5nOulo6j1wd7MEwJuQ9QNEwm83YZ9TTNxTGYXMd63sTThe+enM29XP3YCk588wSo/1SD8e2
+      YTI5KbFMz8ORjZOi8F5/PxdecomcHr2YXLdxIz/9y3Ze68yyJ6ASKoKT3+YIUz2j/exvZHRj
+      vQQqgaHXyeamdnnWg3/dyoYNG2QAisnFF1/MvnAvWhEtXj1j4U6MIzR7jsR5yrOAkWkihX/o
+      VVSt8FM7jiSbTtNYZqehoUEGoJhYrVYWrr6AvtDkzZ9/Jh7v6Zs9R+IeQ4U6p4YJRt5AE5Pf
+      CfBwy06u+ejHALlCTNH5zPWf4e22HVN9GCiKRtOi0zd7juTk7hBnk8p0E45undQ1ioUQdL3z
+      LldddRUgA1B0li1bRsYNyUz+pxIfPUH1jHZsjtM3e46kfJRVoOPFU+8TS+4Z8+fGK9Tbx9qF
+      i6moqABkAIqO0WjkC7ffzF92j25mtUIwmTM0zNs95hmdx3oFOCoce4dkunNcnx0LIQT7Xt7E
+      l2677dg2GYAitG7dOno0P9kpGSQjaJi3B4t17BPqusdxBRimEYi8TjaX3w6BJ4sFAsxzeZg1
+      a9axbTIARchkMvG5m29ky763J33fpfYINTPaxvVZj1mgjLPhVogs/qFNqOrYZ5MerV0vvMw/
+      feWrJ2yTAShS69evpz3VTWpS7wUETQtH7u05GjYjWCdwRuXUKP7IawVpGQr29LDQ5WHJkiUn
+      bJcBKFIWi4Vvffcunn77xUnbp8fbR3l1z7g/X2qAkgmeUZnsAKHoW3ltGRKaxp5n/8R37rrr
+      lH5IMgBF7JJLLqFycS09gfytr3U6ikFlxoKdE1rKyKBM5D7gA4lUO5HEzryF4MDb27nho1dR
+      V3fqkFMZgCKmKAp3/8t3eK71VbQCT5tS3XgAu3vi3RPKx9kSdLJIfAfJdMeEy8kkk8Rad3Pz
+      TTeN+LoMQJGrqqris7d/jk07/1KwB0ZmS4r6uflpix9vU+ipBMHom6QzA+MvQQjeefRx/vXO
+      b7J37158Ph9CCHbu3Inf76e5uVkG4Fxw4403otVZ6fAVoq1cUDdnL9aS/Nxse/LYv1iIDIHI
+      n8mpsXF9fv+bW9hw0SUsX76caDRKW1sbwWCQvXv3sn37dpLJpAzAueK+++/jpfbNJNL57UBm
+      c0SoGWVvz9HI3xVgmKrFCQy9iqaNbYHwUG8fJYe7ueOOO7BarUybNo2amhoSiQSVlZV4vV40
+      TUMRk9kRQ5qQlpYW7r79m9z8oRuOTbY7MYKFqzdTUTP+lp+TdSYV7j2c37G/AKXWGVQ4PzSq
+      IZXZdJq3/v0X/OmRR0+YhGwk8gowhYQQJJNJcrkcmUwGAJ/PRzQa5dChQ8Tjcbq7u0kkEiQS
+      CebPn89N37ydx7Y8c8qKLePh8fZPqNlzJC6TwFiAUQzJdAeRePNZ36epKm/+5y/5jx/fe9aT
+      H+S0KFOqv7+fvr4+SktLsVgs1NXVsWXLFlasWEFraytr1qwhGAyyZ88erFYrTqeTT33qU/j9
+      fl566nU+vuKKce9bMajMWDi23p6jYTVCqRFiBZjZMJJowWR0UlY6Z8TXtZzKmw/9Fz/4H/+T
+      FStWjKpMeQWYQjabjaGhIcrKygiHw8RiMVwuF11dXdTX1/Puu+9y6NAhVq9ejclkoqOjg0wm
+      wy233ML0S2axee+2ce+7uuEgZc78j8qyKsMD5AslGH2LdKb/lO1C03jniT/w9es38pGPfGTU
+      5cl7gCmUSqVIp9OYzWY0TcNisRz7fzwex2azEY/HcblcKIpCMpnEbrejKAqqqnL3Xd8m9V6I
+      dYvXjGm/JnOalVc8jyVPLT8n+1mnmfcThftuNSglVHmuwWRyAqDmVN55/A9svPQybj+up+do
+      yACcw1RV5Z4f/YiOze9x9corR73MUtOiHdTNfr9gx/W7PhN/HSrsajdmowev5xMI1cDW3z7C
+      l9dvYONnPzvmKVdkAM5xmqbx4IMP8vrDL/KZS689a+tQqT3C8nUvjHqc73j8adDIC4HC316a
+      tBoOPtvHXV+8lauvvnp8ZeT5mKRJZjAYuPXWW5k2bRq/vO//sfGSa7GXnm6dAcGMhS0FPfkh
+      f90hziQ2GKf3pW38+/ce4OKLLx53OTIA5wFFUdiwYQPz58/nzq99gysaL2ZW9YxTqgPuaQNU
+      5LnZcyT5fhh2PCEEfTsHcHdX8cxDv2b69InNLyRbgc4jCxcu5PfPPsEhq4+Xmv98wrMCxaDS
+      VIBmz5EMd4fIfwjUnEbr7/dxVdV6nnj4DxM++UHeA5y3Hn74YX77819z1cJ1NHrrqG5sY86y
+      7ZOy77gKd7dbyIr8pE0IwcA+P+lmwf3/9pMJVXlOJq8A56kbbriB/37mYTqdQX735mO461om
+      bd9WZXiu0HyIDcbZ9dv9fGLap9j01Ct5PflBXgHOe0IImpubufeH32L17B7+7mO1OMoKf+v3
+      4w4zXanxf7+mImk6t/Qyz7yIe77/Y+rr6/N4dB+QAdCJbDbLSy+9xG8e+hmLpnfyD9dOx+Uw
+      F2x//9ltojU29stAbDBOx1+6WeReyjf+6Z9ZsWJFnjr+jUwGQGc0TWPr1q381y//D05DK9d+
+      qIJ5TXaMxvzeHf9hwMifQ6O70qg5jUB7kMCuIVbXX8qXb/syS5YsmZR1BGQAdEoIwYEDB3jy
+      ySd4d8tTLGyI8MkrvNRVleYlDK8EjDw9ePoAaKrGUE+Uvh0+ppsaufpvPsH69espKysjEolQ
+      X1/PwMAABoOBZDKJw+Ggp6cHt9uN2WymrKwMh2Pi647JAEjkcjl27NjBc398ioPvvUW5zceF
+      i2xceIGbcrcF0zgCsSNi4Fe9H1SxtJxGMpxicH+Q2OEEtbZ61iy7jA0bNrBgwYJj1Zy3336b
+      bDbL6tWrCYfD7N+/n3A4jNfrpaqqivfeew+bzUYmk+Hyyy/HbJ5YNU4GQDqBEIL+/n62bdvG
+      lrfewNe7GzXVS7k9w4xaCzOml+KttOKwmbDbTJRYDSgKCAHxpEo0niMWz7FnIMuvdqZJDqaw
+      qKXUldezdO4y1l6+llWrVuHxeEbcf1dXF++88w5r165l06ZNzJ07l0AggNvtxmAwsHLlSlpb
+      W+np6WH58uXU1NRM6OeVAdAJIQRtbW3U19fz/vvv09jYiN1up62tjbq6Otrb26mqqiISiWAy
+      mfB4PJSUlGC329E0jYGBATo6Omhvb8fn8xGLxYjFYsTjURAZDAYrtjIHTqcTh8NBdXU1s2bN
+      oqmp6dhEtKNxdPaL4298VVXFYDAcuycQQhxbUnai9wkyADohhKCrqwuj0Ug0GiUej7NkyRL2
+      7duHoig4HA727BmeGcLr9dLZ2cnixYuZN2/eFB95Ycm+QDoSDAYxm834fD68Xi+hUIj+/n5q
+      a2vp6OjA4/GQzWaZPXs2ALHY+GZjOJfIK4AOHf2TH1+lOJmSh5XrzwUyAJKuyb5Akq7JAEi6
+      JgMg6ZoMgKRrMgCSrskASLomAyDpmgyApGsyAJKuyQBIuiYDIOmaDICkazIAkq7JAEi6JgMg
+      6ZoMgKRrMgCSrskASLomAyDpmgyApGsyAJKuyQBIuiYDIOmaDICkazIAkq7JAEi6JgMg6ZoM
+      gKRrMgCSrskASLomAyDpmgyApGsyAJKuyQBIuiYDIOmaDICkazIAkq7JAEi6JgMg6ZoMgKRr
+      MgCSrskASLr2/wG+xHUWKbtH2wAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
